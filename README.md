@@ -23,9 +23,8 @@
 name: Salvatore D'Angelo
 located_in: Marcianise, Italy 🇮🇹
 current_role: Tech Lead @ Guild Living International Italy
-academic_role: University Professor @ Università della Campania "L.Vanvitelli"
 education: PhD in Industrial & Information Engineering (HPC, Cloud, Big Data)
-languages: [Italian 🇮🇹 (native), English 🇬🇧 (C2)]
+languages: [Italian 🇮🇹, English 🇬🇧]
 
 focus_areas:
   - Building tech products from scratch for elderly care & longevity
@@ -71,7 +70,7 @@ timeline
               : 🏋️ DevOps Training Instructor
     2021-2025 : 👨‍🏫 Adjunct Professor (Mobile Dev)
               : 🏗️ Technical Architect @ Healthware
-    2022-now  : 👨‍🏫 University Professor (SW Engineering & OOP)
+    2022-2026  : 👨‍🏫 University Professor (SW Engineering & OOP)
               : 🔬 University Researcher (ML/DL/Cloud)
     2025-now  : 💼 Tech Lead @ Guild Living International
               : Building longevity-focused tech from scratch
@@ -85,16 +84,6 @@ timeline
 - **H2020 European Project** — Toreador: parallelization & dynamic management of Big Data apps
 - **University Professor** — Advanced Software Engineering, OOP, Mobile Development
 - **Published Research** — Machine Learning, Deep Learning, NLP, Cloud Computing, Code Generation
-
----
-
-## 🏃 Beyond the Code
-
-<div align="center">
-
-🏋️ CrossFit &nbsp;|&nbsp; 🚴 Cycling &nbsp;|&nbsp; 🏃 Running &nbsp;|&nbsp; 🔧 Mechanics & Automotive
-
-</div>
 
 ---
 
