@@ -23,13 +23,13 @@ PhD computer engineer · tech lead · lecturer — Marcianise, Italy.
 
 Technology leader building AI-enabled products from problem to production. Software architect, applied AI and cloud-native systems, university lecturer.
 
-Today I lead technology at Guild Living: **Tech Lead since September 2025** and **Head of Technology ad interim since July 2026**. I own the architecture, the security model and the release process, and I designed a self-hosted, GDPR-compliant LLM platform.
+Today I lead technology at Guild Living as **Tech Lead since September 2025**. I own the architecture, the security model and the release process, and I designed a self-hosted, GDPR-compliant LLM platform.
 
 Before that I co-founded **Geekers**, a cloud-native software startup, and shipped systems for the City of Naples and for a regional courier. With the **C.I.N.I.** consortium I coordinated ML and NLP projects, including nationwide systems for the Italian Ministry of Justice.
 
 ```yaml
 name: Salvatore D'Angelo, Ph.D.
-role: Tech Lead / Head of Technology ad interim @ Guild Living International Italy
+role: Tech Lead @ Guild Living International Italy
 located_in: Marcianise (CE), Italy · works remote
 education: PhD in Industrial and Information Engineering (2020) · MSc Computer Engineering, 110/110 cum laude
 languages: [Italian — native, English — C2]
@@ -112,7 +112,7 @@ timeline
               : Advanced SW Engineering, OOP, Mobile (Flutter/BLoC)
     2022-2025 : 🔬 University Researcher
               : ML/DL and code generation for adaptive software
-    2025-now  : 💼 Tech Lead → Head of Technology ad interim @ Guild Living
+    2025-now  : 💼 Tech Lead @ Guild Living
               : AI-enabled products, self-hosted LLM platform
 ```
 
